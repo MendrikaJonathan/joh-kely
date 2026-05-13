@@ -1,0 +1,19 @@
+{
+  "name": "techinside-frontend",
+  "version": "3.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "nodemon": "^3.1.14",
+    "vite": "^5.0.0"
+  }
+}

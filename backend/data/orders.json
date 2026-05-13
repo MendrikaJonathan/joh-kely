@@ -1,0 +1,60 @@
+[
+  {
+    "id": "CMD-0001",
+    "client_id": 3,
+    "clientId": 3,
+    "client_name": "nico",
+    "clientName": "nico",
+    "items": [
+      {
+        "productId": 1,
+        "qty": 1,
+        "price": 1000000,
+        "name": "iphone 17"
+      }
+    ],
+    "subtotal": 1000000,
+    "livraison": 5000,
+    "total": 1005000,
+    "adresse": {
+      "nom": "nico ",
+      "adresse": "101",
+      "ville": "Antananarivo",
+      "quartier": "alakamisy",
+      "telephone": "0377062695"
+    },
+    "payment": "paiement a la livraison",
+    "status": "annule",
+    "date": "2026-05-07",
+    "created_at": "2026-05-07T08:02:42.607Z"
+  },
+  {
+    "id": "CMD-0002",
+    "client_id": 5,
+    "clientId": 5,
+    "client_name": "odyoh",
+    "clientName": "odyoh",
+    "items": [
+      {
+        "productId": 2,
+        "qty": 1,
+        "price": 1000000,
+        "name": "ordinateur nitro 5"
+      }
+    ],
+    "subtotal": 1000000,
+    "livraison": 5000,
+    "total": 1005000,
+    "adresse": {
+      "nom": "odyoh",
+      "adresse": "102",
+      "ville": "Antananarivo",
+      "quartier": "anosy",
+      "telephone": "0340000001"
+    },
+    "payment": "paiement a la livraison",
+    "status": "livre",
+    "date": "2026-05-07",
+    "created_at": "2026-05-07T08:14:10.168Z"
+  }
+]

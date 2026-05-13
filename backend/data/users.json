@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "email": "admin@techinside.mg",
+    "password": "Admin@2024",
+    "name": "Admin TECH-INSIDE",
+    "role": "admin",
+    "avatar": "AD",
+    "shop_name": "",
+    "phone": "",
+    "city": "Antananarivo",
+    "banned": false,
+    "created_at": "2026-05-06T10:07:40.780Z"
+  },
+  {
+    "id": 2,
+    "email": "joh@gmail.com",
+    "password": "azerty",
+    "name": "joh",
+    "role": "vendeur",
+    "avatar": "J",
+    "shop_name": "joh kely",
+    "shopName": "joh kely",
+    "phone": "0377062695",
+    "city": "Antananarivo",
+    "banned": false,
+    "created_at": "2026-05-06T10:11:57.122Z"
+  },
+  {
+    "id": 3,
+    "email": "nico@gmail.com",
+    "password": "azerty",
+    "name": "nico",
+    "role": "client",
+    "avatar": "N",
+    "shop_name": "",
+    "shopName": "",
+    "phone": "",
+    "city": "Antananarivo",
+    "banned": false,
+    "created_at": "2026-05-07T07:18:10.589Z"
+  },
+  {
+    "id": 4,
+    "email": "landry@gmail.com",
+    "password": "azerty",
+    "name": "landry",
+    "role": "vendeur",
+    "avatar": "L",
+    "shop_name": "Vary body",
+    "shopName": "Vary body",
+    "phone": "0340000001",
+    "city": "Antananarivo",
+    "banned": false,
+    "created_at": "2026-05-07T08:06:04.264Z"
+  },
+  {
+    "id": 5,
+    "email": "odyoh@gmail.com",
+    "password": "azerty",
+    "name": "odyoh",
+    "role": "client",
+    "avatar": "O",
+    "shop_name": "",
+    "shopName": "",
+    "phone": "",
+    "city": "Antananarivo",
+    "banned": false,
+    "created_at": "2026-05-07T08:13:24.799Z"
+  }
+]
